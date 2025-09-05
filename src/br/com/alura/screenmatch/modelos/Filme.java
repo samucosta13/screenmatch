@@ -9,6 +9,11 @@ public class Filme extends Titulo implements Classificavel {
         super(nome, anoDeLancamento);
     }
 
+    @Override
+    public String toString() {
+        return "Filme: " + super.toString();
+    }
+
     public String getDiretor() {
         return diretor;
     }

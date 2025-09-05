@@ -13,6 +13,11 @@ public class Titulo {
         this.anoDeLancamento = anoDeLancamento;
     }
 
+    @Override
+    public String toString() {
+        return (this.nome + " (" + this.anoDeLancamento + ")");
+    }
+
     public int getTotalAvaliacoes() {
         return this.totalAvaliacoes;
     }
