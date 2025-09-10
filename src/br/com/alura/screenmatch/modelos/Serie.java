@@ -12,7 +12,7 @@ public class Serie extends Titulo {
 
     @Override
     public String toString() {
-        return "Serie: " + super.toString();
+        return "Série: " + super.toString();
     }
 
     public int getTemporadas() {
