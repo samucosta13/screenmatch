@@ -2,6 +2,7 @@ package br.com.alura.screenmatch.principal;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Comparator;
 
 import br.com.alura.screenmatch.modelos.Filme;
 import br.com.alura.screenmatch.modelos.Serie;
@@ -13,7 +14,7 @@ public class PrincipalComListas {
         meuFilme.avalia(9);
         Filme outroFilme = new Filme("Avatar", 2023);
         outroFilme.avalia(6);
-        var filmeDoPaulo = new Filme("Dogville", 200);
+        var filmeDoPaulo = new Filme("Dogville", 2000);
         filmeDoPaulo.avalia(10);
         Serie lost = new Serie("Lost", 2000);
 
@@ -41,6 +42,9 @@ public class PrincipalComListas {
 
         Collections.sort(lista);
         System.out.println("Lista de títulos ordenados:");
+        System.out.println(lista);
+
+        lista.sort(Comparator.comparing(Titulo::getAnoDeLancamento));
         System.out.println(lista);
     }
 }
